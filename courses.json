@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "name": "Introduction to Python",
+        "description": "A beginner's guide to Python programming.",
+        "target_date": "2023-12-31",
+        "status": "Not Started",
+        "created_at": "2026-03-02T10:27:44.451497"
+    }
+]
